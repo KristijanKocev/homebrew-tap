@@ -1,8 +1,8 @@
 class Lidwatch < Formula
   desc "Sleeps a MacBook when its lid closes while docked"
   homepage "https://github.com/KristijanKocev/lidwatch"
-  url "https://github.com/KristijanKocev/lidwatch/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "afaae504e0464f748571179d011f3c89d6531893c75ad1cf1b8e4ed8545c2e99"
+  url "https://github.com/KristijanKocev/lidwatch/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "3cab8a987a8cf6686949bb02a2fb5a44c9a27e62a0ca0ba30151fac8b8be0df9"
   license "MIT"
 
   depends_on :macos
